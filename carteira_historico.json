@@ -1,16 +1,4 @@
 {
- "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/custo-de-capital-e-o-principal-desafio-para-crescimento-do-brasil-diz-ceo-do-itau.shtml": {
-  "titulo": "Custo de capital é o principal desafio para crescimento do Brasil, diz CEO do Itaú",
-  "fonte": "Folha Mercado",
-  "dt": "2026-11-23T19:56:00+00:00",
-  "img": ""
- },
- "https://valorinveste.globo.com/mercados/noticia/2026/11/23/brasil-estara-em-situacao-melhor-em-dois-ou-tres-anos-diz-roberto-setubal-do-itau.ghtml": {
-  "titulo": "Brasil estará em situação melhor em dois ou três anos, diz Roberto Setubal, do Itaú",
-  "fonte": "Valor Investe",
-  "dt": "2026-11-23T17:25:22+00:00",
-  "img": "https://s2-valorinveste.glbimg.com/6p9EP48lLQpyb4aCC4d3_P_BgoY=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2026/y/S/pK616jSwC7vzH0rdPzwg/roberto-setubal.avif"
- },
  "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/11/24/casa-propria-com-selic-a-1375percent-vale-comprar-agora-ou-esperar.ghtml": {
   "titulo": "Casa própria com Selic a 13,75%: vale comprar agora ou esperar?",
   "fonte": "Valor Investe",
@@ -178,5 +166,23 @@
   "fonte": "Valor Investe",
   "dt": "2026-11-27T10:41:27+00:00",
   "img": "https://s2-valorinveste.glbimg.com/6yS3cA3vCiPmfZcmK_1ly4R7fIk=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2025/Y/T/Og8T6CQbqW23B4COa5yA/gettyimages-1482526677.jpg"
+ },
+ "https://investnews.com.br/negocios/anvisa-caneta-obesidade-althaia/": {
+  "titulo": "De menor aprendiz a empresário da saúde: o self-made man por trás da nova caneta emagrecedora no Brasil",
+  "fonte": "InvestNews",
+  "dt": "2026-11-30T14:14:12+00:00",
+  "img": "https://www.youtube.com/embed/2kfeIGbkDbE"
+ },
+ "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml": {
+  "titulo": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
+  "fonte": "G1 Economia",
+  "dt": "2026-11-30T14:13:21+00:00",
+  "img": "https://s2-g1.glbimg.com/NW441sBbZYtrB8g6pTzSKor8xQg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/v/A/AUYVU7QASVcOOHa4shaQ/lombo.jpg"
+ },
+ "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/11/30/tem-acoes-do-itau-itub3-itub4-veja-quanto-vai-cair-na-sua-conta-em-2027.ghtml": {
+  "titulo": "Tem ações do Itaú (ITUB3; ITUB4)? Veja quanto vai cair na sua conta em 2027",
+  "fonte": "Valor Investe",
+  "dt": "2026-11-30T13:24:05+00:00",
+  "img": "https://s2-valorinveste.glbimg.com/btbhPlqI83fDGHOpnwqJo4B3_IY=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2025/m/n/Aw5KsXQkyuHuhM396yLw/itau-sm2-1.jpg"
  }
 }

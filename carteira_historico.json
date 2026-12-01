@@ -1,10 +1,4 @@
 {
- "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/11/24/casa-propria-com-selic-a-1375percent-vale-comprar-agora-ou-esperar.ghtml": {
-  "titulo": "Casa própria com Selic a 13,75%: vale comprar agora ou esperar?",
-  "fonte": "Valor Investe",
-  "dt": "2026-11-24T09:00:00+00:00",
-  "img": "https://s2-valorinveste.glbimg.com/0jyb51wdkDa_Ds029D-26oItjuY=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2025/6/w/9PBe1BRBKasyTpOSVLuw/ai-generated-9231988-1280.jpg"
- },
  "https://www.cnnbrasil.com.br/infra/safira-pede-recuperacao-judicial-com-r-559-milhoes-em-dividas/": {
   "titulo": "Safira pede recuperação judicial com R$ 559 milhões em dívidas",
   "fonte": "CNN Brasil",
@@ -189,6 +183,12 @@
   "titulo": "Veja quais empresas da bolsa vão pagar dividendos em dezembro",
   "fonte": "Exame",
   "dt": "2026-12-01T05:00:58+00:00",
+  "img": ""
+ },
+ "https://exame.com/economia/pib-do-3o-trimestre-deve-registrar-primeira-queda-em-mais-de-cinco-anos-apontam-projecoes/": {
+  "titulo": "PIB do 3º trimestre deve registrar primeira queda em mais de cinco anos, apontam projeções",
+  "fonte": "Exame",
+  "dt": "2026-12-01T06:00:09+00:00",
   "img": ""
  }
 }

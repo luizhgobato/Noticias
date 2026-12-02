@@ -1,28 +1,4 @@
 {
- "https://www.cnnbrasil.com.br/infra/safira-pede-recuperacao-judicial-com-r-559-milhoes-em-dividas/": {
-  "titulo": "Safira pede recuperação judicial com R$ 559 milhões em dívidas",
-  "fonte": "CNN Brasil",
-  "dt": "2026-11-24T19:45:30+00:00",
-  "img": ""
- },
- "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/11/24/itau-itub4-e-bv-promovem-cortes-e-engrossam-onda-de-demissoes-no-setor-financeiro.ghtml": {
-  "titulo": "Itaú (ITUB4) e BV promovem cortes e engrossam onda de demissões no setor financeiro",
-  "fonte": "Valor Investe",
-  "dt": "2026-11-24T19:39:03+00:00",
-  "img": "https://s2-valorinveste.glbimg.com/-DTgiJ-irXFKXUkIl4vrHAiSaYM=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2021/C/j/Gtw0MWSpOP9YUiQBXzvw/gettyimages-98060759.jpg"
- },
- "https://www.infomoney.com.br/business/itau-entra-no-mcmv-e-avanca-sobre-mercado-dominado-pela-caixa/": {
-  "titulo": "Itaú entra no MCMV e avança sobre mercado dominado pela Caixa",
-  "fonte": "InfoMoney",
-  "dt": "2026-11-24T22:51:03+00:00",
-  "img": "https://www.infomoney.com.br/wp-content/uploads/2025/04/53804115232_02913618b5_o.jpg?fit=300%2C179&amp;quality=70&amp;strip=all"
- },
- "https://www.moneytimes.com.br/banco-do-brasil-bbas3-nega-decisao-sobre-ipos-de-empresas-do-grupo-apos-questionamento-da-cvm-rnda/": {
-  "titulo": "Banco do Brasil (BBAS3) nega decisão sobre IPOs de empresas do grupo após questionamento da CVM",
-  "fonte": "Money Times",
-  "dt": "2026-11-24T23:09:08+00:00",
-  "img": ""
- },
  "https://www.moneytimes.com.br/itau-itub4-entra-no-minha-casa-minha-vida-e-avanca-sobre-mercado-dominado-pela-caixa-fets/": {
   "titulo": "Itaú (ITUB4) entra no Minha Casa, Minha Vida e avança sobre mercado dominado pela Caixa",
   "fonte": "Money Times",
@@ -222,7 +198,7 @@
   "img": ""
  },
  "https://redir.folha.com.br/redir/online/mercado/rss091/*https://aovivo.folha.uol.com.br/mercado/2026/10/25/6568-dolar-empresas-e-bolsas-acompanhe-ao-vivo-o-mercado.shtml#post468085": {
-  "titulo": "Ações do Banco do Brasil sobem mais de 4% com rumores sobre sucessão na presidência",
+  "titulo": "Ações do Banco do Brasil sobem mais de 2% com rumores sobre sucessão na presidência",
   "fonte": "Folha Mercado",
   "dt": "2026-12-01T15:56:00+00:00",
   "img": ""
@@ -238,5 +214,29 @@
   "fonte": "Exame",
   "dt": "2026-12-01T11:36:50+00:00",
   "img": ""
+ },
+ "https://www.infomoney.com.br/onde-investir/as-5-acoes-mais-recomendadas-apos-o-beneficio-da-duvida-dado-a-trabuco-na-fazenda/": {
+  "titulo": "As 5 ações mais recomendadas após o “benefício da dúvida” dado a Trabuco na Fazenda",
+  "fonte": "InfoMoney",
+  "dt": "2026-12-02T08:00:00+00:00",
+  "img": "https://www.infomoney.com.br/wp-content/uploads/2025/05/Itau_Logo.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+ },
+ "https://exame.com/invest/mercados/com-trabuco-bancos-voltam-a-por-risco-nas-carteiras-de-acoes-para-dezembro/": {
+  "titulo": "Com Trabuco, bancos voltam a pôr risco nas carteiras de ações para dezembro",
+  "fonte": "Exame",
+  "dt": "2026-12-02T05:00:33+00:00",
+  "img": ""
+ },
+ "https://www.moneytimes.com.br/itau-bba-escolhe-tres-acoes-de-bancos-para-apostar-em-2027-e-o-inter-e-uma-delas-confira-miql/": {
+  "titulo": "Itaú BBA escolhe três ações de bancos para apostar em 2027 — e o Inter é uma delas; confira",
+  "fonte": "Money Times",
+  "dt": "2026-12-01T21:33:50+00:00",
+  "img": ""
+ },
+ "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/01/itau-itub3-itub4-pode-ultrapassar-vale-vale3-em-peso-no-ibovespa-com-nova-composicao-do-indice.ghtml": {
+  "titulo": "Itaú (ITUB3, ITUB4) pode ultrapassar Vale (VALE3) em peso no Ibovespa com nova composição do índice",
+  "fonte": "Valor Investe",
+  "dt": "2026-12-01T20:54:24+00:00",
+  "img": "https://s2-valorinveste.glbimg.com/BvoZ4OkijJjWTPsuh6Jh9i2ZE3Q=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2024/G/Z/0VlkQ3QuSpCmfQuyEXrQ/whatsapp-image-2024-09-17-at-19.47.58.jpeg"
  }
 }

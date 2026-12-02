@@ -1,16 +1,4 @@
 {
- "https://valorinveste.globo.com/objetivo/de-olho-no-mercado/noticia/2026/11/25/cvm-multa-trio-em-r-15-milhao-por-fraude-contra-clientes-do-bb-investimentos.ghtml": {
-  "titulo": "CVM multa trio em R$ 1,5 milhão por fraude contra clientes do BB Investimentos",
-  "fonte": "Valor Investe",
-  "dt": "2026-11-25T20:15:51+00:00",
-  "img": "https://s2-valorinveste.glbimg.com/0s0LG3OQ2vzqlbNyDFs6k12rvag=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2020/d/K/OYHYZETT6P7k1mZQAECg/gettyimages-1253833494.jpg"
- },
- "https://www.moneytimes.com.br/irb-irbr3-o-que-fez-o-btg-elevar-o-preco-alvo-da-acao-e-enxergar-potencial-de-alta-de-54-lmrs/": {
-  "titulo": "IRB (IRBR3): o que fez o BTG elevar o preço-alvo da ação e enxergar potencial de alta de 54%?",
-  "fonte": "Money Times",
-  "dt": "2026-11-25T19:09:15+00:00",
-  "img": ""
- },
  "https://www.infomoney.com.br/mercados/brasil-ve-queda-de-alocacao-entre-emergentes-e-mexico-ganha-espaco-vale-lidera-saida/": {
   "titulo": "Brasil vê queda de alocação de investidores e México ganha espaço; Vale lidera saídas",
   "fonte": "InfoMoney",
@@ -262,5 +250,11 @@
   "fonte": "InfoMoney",
   "dt": "2026-12-02T17:18:22+00:00",
   "img": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Marcio-com-Oxford-pretos-classicos.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+ },
+ "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/tcu-ve-risco-em-carteira-da-previ-e-recomenda-revisao-da-politica-de-investimentos.shtml": {
+  "titulo": "TCU vê risco em carteira da Previ e recomenda revisão da política de investimentos",
+  "fonte": "Folha Mercado",
+  "dt": "2026-12-02T21:31:00+00:00",
+  "img": ""
  }
 }

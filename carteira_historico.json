@@ -11,12 +11,6 @@
   "dt": "2026-11-25T19:09:15+00:00",
   "img": ""
  },
- "https://www.cnnbrasil.com.br/agro/comissao-de-agricultura-convida-durigan-e-presidente-do-bb-para-depoimentos/": {
-  "titulo": "Comissão de Agricultura convida Durigan e presidente do BB para depoimentos",
-  "fonte": "CNN Brasil",
-  "dt": "2026-11-25T17:40:41+00:00",
-  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/divulgacao.jpg?w=200"
- },
  "https://www.infomoney.com.br/mercados/brasil-ve-queda-de-alocacao-entre-emergentes-e-mexico-ganha-espaco-vale-lidera-saida/": {
   "titulo": "Brasil vê queda de alocação de investidores e México ganha espaço; Vale lidera saídas",
   "fonte": "InfoMoney",
@@ -262,5 +256,11 @@
   "fonte": "Money Times",
   "dt": "2026-12-02T13:04:22+00:00",
   "img": ""
+ },
+ "https://www.infomoney.com.br/advisor/k3-amplia-presenca-no-rio-com-novo-escritorio-e-chegada-de-nove-ex-itau/": {
+  "titulo": "K3 amplia presença no Rio com novo escritório e chegada de nove ex-Itaú",
+  "fonte": "InfoMoney",
+  "dt": "2026-12-02T17:18:22+00:00",
+  "img": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Marcio-com-Oxford-pretos-classicos.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
  }
 }

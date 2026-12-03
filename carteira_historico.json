@@ -17,12 +17,6 @@
   "dt": "2026-11-26T19:31:37+00:00",
   "img": ""
  },
- "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/11/26/depois-do-itau-santander-avalia-entrar-no-minha-casa-minha-vida.ghtml": {
-  "titulo": "Depois do Itaú, Santander avalia entrar no Minha Casa Minha Vida",
-  "fonte": "Valor Investe",
-  "dt": "2026-11-26T14:55:10+00:00",
-  "img": "https://s2-valorinveste.glbimg.com/ZQ2StAfe9stBCdjPLeRh6WK5e8Q=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2020/r/3/P7ZOAGQ7WI2da3MPTjwQ/agencia-teresopolis.jpg"
- },
  "https://olhardigital.com.br/2026/11/26/seguranca/banco-do-brasil-e-google-bloqueiam-77-mil-ligacoes-falsas-em-uma-semana/": {
   "titulo": "Banco do Brasil e Google bloqueiam 77 mil ligações falsas em uma semana",
   "fonte": "Olhar Digital",
@@ -267,6 +261,18 @@
   "titulo": "Banco do Brasil lança conta global em parceria com Wise",
   "fonte": "Folha Mercado",
   "dt": "2026-12-02T22:25:00+00:00",
+  "img": ""
+ },
+ "https://www.moneytimes.com.br/volta-caffarelli-possivel-retorno-ao-comando-do-banco-do-brasil-bbas3-ganha-torcida-de-peso-seria-fantastico-diz-ex-ceo-do-bb-miql/": {
+  "titulo": "Volta, Caffarelli? Possível retorno ao comando do Banco do Brasil (BBAS3) ganha torcida de peso: “Seria fantástico”, diz ex-CEO",
+  "fonte": "Money Times",
+  "dt": "2026-12-03T14:42:11+00:00",
+  "img": ""
+ },
+ "https://exame.com/exame-in/bolsa-barata-nao-basta-o-que-falta-para-o-estrangeiro-aumentar-aposta-no-brasil-segundo-o-itau-bba/": {
+  "titulo": "Bolsa barata não basta: o que falta para o estrangeiro aumentar aposta no Brasil, segundo o Itaú BBA",
+  "fonte": "Exame",
+  "dt": "2026-12-03T12:00:34+00:00",
   "img": ""
  }
 }

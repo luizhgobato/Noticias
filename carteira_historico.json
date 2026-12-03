@@ -1,22 +1,4 @@
 {
- "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bb-e-google-bloqueiam-mais-de-77-mil-chamadas-fraudulentas": {
-  "titulo": "BB e Google bloqueiam mais de 77 mil chamadas fraudulentas",
-  "fonte": "Agência Brasil",
-  "dt": "2026-11-26T19:45:00+00:00",
-  "img": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg"
- },
- "https://www.moneytimes.com.br/alta-do-banco-do-brasil-bbas3-e-fogo-de-palha-gestora-ve-uma-foto-ruim-de-uma-realidade-pior-ainda-rnda/": {
-  "titulo": "Alta do Banco do Brasil (BBAS3) é ‘fogo de palha’? Gestora vê uma foto ruim de uma realidade pior ainda",
-  "fonte": "Money Times",
-  "dt": "2026-11-26T19:42:55+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/mais-concorrencia-para-a-caixa-apos-itau-santander-brasil-avalia-entrar-para-o-minha-casa-minha-vida-miql/": {
-  "titulo": "Depois do Itaú, Santander Brasil (SANB11) confirma planos para entrar no Minha Casa, Minha Vida",
-  "fonte": "Money Times",
-  "dt": "2026-11-26T19:31:37+00:00",
-  "img": ""
- },
  "https://olhardigital.com.br/2026/11/26/seguranca/banco-do-brasil-e-google-bloqueiam-77-mil-ligacoes-falsas-em-uma-semana/": {
   "titulo": "Banco do Brasil e Google bloqueiam 77 mil ligações falsas em uma semana",
   "fonte": "Olhar Digital",
@@ -297,6 +279,12 @@
   "titulo": "Adeus, Taesa (TAEE11) e Caixa Seguridade (CXSE3): Safra tira dupla da carteira de dividendos; veja quais entraram",
   "fonte": "Money Times",
   "dt": "2026-12-03T17:14:21+00:00",
+  "img": ""
+ },
+ "https://www.moneytimes.com.br/moodys-corta-nota-do-banco-do-brasil-bbas3-mas-mantem-rating-por-expectativa-de-apoio-do-governo-mlim/": {
+  "titulo": "Moody’s corta nota do Banco do Brasil (BBAS3), mas mantém rating por expectativa de apoio do governo",
+  "fonte": "Money Times",
+  "dt": "2026-12-03T19:24:31+00:00",
   "img": ""
  }
 }

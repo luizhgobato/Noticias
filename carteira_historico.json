@@ -1,16 +1,4 @@
 {
- "https://olhardigital.com.br/2026/11/26/seguranca/banco-do-brasil-e-google-bloqueiam-77-mil-ligacoes-falsas-em-uma-semana/": {
-  "titulo": "Banco do Brasil e Google bloqueiam 77 mil ligações falsas em uma semana",
-  "fonte": "Olhar Digital",
-  "dt": "2026-11-26T22:59:41+00:00",
-  "img": "https://olhardigital.com.br/wp-content/uploads/2026/11/banco_do_brasil-1024x768.jpg"
- },
- "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/ceo-do-itau-parabeniza-trabuco-pela-indicacao-ao-ministerio-da-fazenda.shtml": {
-  "titulo": "CEOs do Itaú e do Santander parabenizam Trabuco pela indicação ao Ministério da Fazenda",
-  "fonte": "Folha Mercado",
-  "dt": "2026-11-26T23:29:00+00:00",
-  "img": ""
- },
  "https://www.moneytimes.com.br/o-que-a-ceo-do-banco-do-brasil-bbas3-disse-sobre-trabuco-apos-escolha-para-a-fazenda-miql/": {
   "titulo": "O que a CEO do Banco do Brasil (BBAS3) disse sobre Trabuco após escolha para a Fazenda",
   "fonte": "Money Times",
@@ -297,6 +285,18 @@
   "titulo": "‘IA vai aumentar participação dos lucros no PIB. Tem que estar posicionado em ações dos EUA’, diz Bruno Serra, do Itaú",
   "fonte": "Money Times",
   "dt": "2026-12-03T21:39:28+00:00",
+  "img": ""
+ },
+ "https://www.moneytimes.com.br/nubank-discriminado-entenda-a-resolucao-do-cade-que-pode-punir-banco-do-brasil-bradesco-caixa-e-santander/": {
+  "titulo": "Nubank discriminado? Entenda a resolução do Cade que pode punir Banco do Brasil, Bradesco, Caixa e Santander",
+  "fonte": "Money Times",
+  "dt": "2026-12-03T22:32:38+00:00",
+  "img": ""
+ },
+ "https://www.moneytimes.com.br/o-que-mudou-nos-mercados-apos-o-trabuco-gestores-do-itau-projetam-2027-mlim/": {
+  "titulo": "O que mudou nos mercados após o Trabuco? Gestores do Itaú projetam 2027",
+  "fonte": "Money Times",
+  "dt": "2026-12-03T22:15:31+00:00",
   "img": ""
  }
 }

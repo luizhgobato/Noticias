@@ -1,16 +1,4 @@
 {
- "https://www.moneytimes.com.br/petrobras-petr4-e-as-acoes-favoritas-para-iniciar-a-semana-confira-as-recomendacoes-jcav/": {
-  "titulo": "Petrobras (PETR4) e as ações favoritas para iniciar a semana; confira as recomendações",
-  "fonte": "Money Times",
-  "dt": "2026-11-28T14:51:45+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/xxx-xxx-e-outras-tres-acoes-para-investir-no-curto-prazo-segundo-a-terra-investimentos-miql/": {
-  "titulo": "Itaú (ITUB4), BB Seguridade (BBSE3) e outras três ações para investir, segundo a Terra Investimentos",
-  "fonte": "Money Times",
-  "dt": "2026-11-28T14:50:00+00:00",
-  "img": ""
- },
  "https://investnews.com.br/negocios/anvisa-caneta-obesidade-althaia/": {
   "titulo": "De menor aprendiz a empresário da saúde: o self-made man por trás da nova caneta emagrecedora no Brasil",
   "fonte": "InvestNews",
@@ -267,6 +255,12 @@
   "titulo": "Itaú Empresas ilumina Ponte Estaiada em homenagem a empreendedores",
   "fonte": "CNN Brasil",
   "dt": "2026-12-05T01:13:17+00:00",
+  "img": ""
+ },
+ "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bb-melhorara-resultados-ate-1o-tri-de-2027-e-troca-de-comando-e-especulacao-diz-presidente.shtml": {
+  "titulo": "BB melhorará resultados até 1º tri de 2027, e troca de comando é especulação, diz presidente",
+  "fonte": "Folha Mercado",
+  "dt": "2026-12-05T16:45:00+00:00",
   "img": ""
  }
 }

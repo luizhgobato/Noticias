@@ -1,34 +1,4 @@
 {
- "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-conselho-da-febraban-defende-recuperar-grau-de-investimento-como-meta-do-lula-4.shtml": {
-  "titulo": "Presidente do conselho da Febraban defende recuperar grau de investimento como meta do Lula 4",
-  "fonte": "Folha Mercado",
-  "dt": "2026-12-01T16:49:00+00:00",
-  "img": ""
- },
- "https://www.cnnbrasil.com.br/economia/money/macroeconomia/maluhy-pede-ao-governo-que-deixe-galipolo-montar-sua-equipe-no-bc/": {
-  "titulo": "Maluhy pede ao governo que deixe Galípolo montar sua equipe no BC",
-  "fonte": "CNN Brasil",
-  "dt": "2026-12-01T16:37:39+00:00",
-  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM2P144-BASEIMAGE.jpg?w=200"
- },
- "https://investnews.com.br/economia/presidentes-do-bc-e-do-itau-veem-trabuco-na-fazenda-como-sinal-de-pragmatismo-do-governo-lula/": {
-  "titulo": "Presidentes do BC e do Itaú veem Trabuco na Fazenda como sinal de pragmatismo do governo Lula",
-  "fonte": "InvestNews",
-  "dt": "2026-12-01T16:34:04+00:00",
-  "img": ""
- },
- "https://redir.folha.com.br/redir/online/mercado/rss091/*https://aovivo.folha.uol.com.br/mercado/2026/10/25/6568-dolar-empresas-e-bolsas-acompanhe-ao-vivo-o-mercado.shtml#post468085": {
-  "titulo": "Ações do Banco do Brasil sobem mais de 2% com rumores sobre sucessão na presidência",
-  "fonte": "Folha Mercado",
-  "dt": "2026-12-01T15:56:00+00:00",
-  "img": ""
- },
- "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/01/paulo-caffarelli-e-alexandre-abreu-sao-avaliados-para-presidencia-do-bb-bbas3-dizem-fontes.ghtml": {
-  "titulo": "Paulo Caffarelli e Alexandre Abreu são avaliados para presidência do BB (BBAS3), dizem fontes",
-  "fonte": "Valor Investe",
-  "dt": "2026-12-01T15:24:32+00:00",
-  "img": "https://s2-valorinveste.glbimg.com/6HXQoNK7vMkSrJn_L1w9d8Y5jE4=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2026/G/O/9Y48jwTAayBTQVxjz74A/banco-do-brasil.webp"
- },
  "https://www.infomoney.com.br/onde-investir/as-5-acoes-mais-recomendadas-apos-o-beneficio-da-duvida-dado-a-trabuco-na-fazenda/": {
   "titulo": "As 5 ações mais recomendadas após o “benefício da dúvida” dado a Trabuco na Fazenda",
   "fonte": "InfoMoney",
@@ -40,18 +10,6 @@
   "fonte": "Exame",
   "dt": "2026-12-02T05:00:33+00:00",
   "img": ""
- },
- "https://www.moneytimes.com.br/itau-bba-escolhe-tres-acoes-de-bancos-para-apostar-em-2027-e-o-inter-e-uma-delas-confira-miql/": {
-  "titulo": "Itaú BBA escolhe três ações de bancos para apostar em 2027 — e o Inter é uma delas; confira",
-  "fonte": "Money Times",
-  "dt": "2026-12-01T21:33:50+00:00",
-  "img": ""
- },
- "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/01/itau-itub3-itub4-pode-ultrapassar-vale-vale3-em-peso-no-ibovespa-com-nova-composicao-do-indice.ghtml": {
-  "titulo": "Itaú (ITUB3, ITUB4) pode ultrapassar Vale (VALE3) em peso no Ibovespa com nova composição do índice",
-  "fonte": "Valor Investe",
-  "dt": "2026-12-01T20:54:24+00:00",
-  "img": "https://s2-valorinveste.glbimg.com/BvoZ4OkijJjWTPsuh6Jh9i2ZE3Q=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2024/G/Z/0VlkQ3QuSpCmfQuyEXrQ/whatsapp-image-2024-09-17-at-19.47.58.jpeg"
  },
  "https://www.moneytimes.com.br/dividendos-jcp-dezembro-petrobras-petr4-itau-itub4-gerdau-ggbr4-mlem/": {
   "titulo": "Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4) são alguns dos destaques",
@@ -231,6 +189,24 @@
   "titulo": "Casas Bahia pede autorização para financiamento de até R$ 1 bilhão com Banco do Brasil",
   "fonte": "InvestNews",
   "dt": "2026-12-07T12:52:13+00:00",
+  "img": ""
+ },
+ "https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-combo-que-fez-acao-virar-foguete-e-liderar-ganhos-do-ibovespa/": {
+  "titulo": "Banco do Brasil (BBAS3): o ‘combo’ que fez ação virar foguete e liderar ganhos do Ibovespa",
+  "fonte": "Money Times",
+  "dt": "2026-12-08T21:19:56+00:00",
+  "img": ""
+ },
+ "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/08/aumento-da-csll-e-dividendos-quem-perde-mais-entre-itau-bradesco-bb-e-santander.ghtml": {
+  "titulo": "Aumento da CSLL e dividendos: quem perde mais entre Itaú, Bradesco, BB e Santander?",
+  "fonte": "Valor Investe",
+  "dt": "2026-12-08T15:34:29+00:00",
+  "img": "https://s2-valorinveste.glbimg.com/g-CajFQFUXOG160OsVL6-yzmN78=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2020/z/a/AbK6PATj2i0KOpf6HysA/gettyimages-847334914.jpg"
+ },
+ "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-deve-escolher-rossano-maranhao-para-presidir-banco-do-brasil-diante-de-crise.shtml": {
+  "titulo": "Lula deve escolher Rossano Maranhão para presidir Banco do Brasil diante de crise",
+  "fonte": "Folha Mercado",
+  "dt": "2026-12-08T13:44:00+00:00",
   "img": ""
  }
 }

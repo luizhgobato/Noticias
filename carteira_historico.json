@@ -1,22 +1,4 @@
 {
- "https://investnews.com.br/negocios/anvisa-caneta-obesidade-althaia/": {
-  "titulo": "De menor aprendiz a empresário da saúde: o self-made man por trás da nova caneta emagrecedora no Brasil",
-  "fonte": "InvestNews",
-  "dt": "2026-11-30T14:14:12+00:00",
-  "img": "https://www.youtube.com/embed/2kfeIGbkDbE"
- },
- "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml": {
-  "titulo": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
-  "fonte": "G1 Economia",
-  "dt": "2026-11-30T14:13:21+00:00",
-  "img": "https://s2-g1.glbimg.com/NW441sBbZYtrB8g6pTzSKor8xQg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/v/A/AUYVU7QASVcOOHa4shaQ/lombo.jpg"
- },
- "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/11/30/tem-acoes-do-itau-itub3-itub4-veja-quanto-vai-cair-na-sua-conta-em-2027.ghtml": {
-  "titulo": "Tem ações do Itaú (ITUB3; ITUB4)? Veja quanto vai cair na sua conta em 2027",
-  "fonte": "Valor Investe",
-  "dt": "2026-11-30T13:24:05+00:00",
-  "img": "https://s2-valorinveste.glbimg.com/btbhPlqI83fDGHOpnwqJo4B3_IY=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2025/m/n/Aw5KsXQkyuHuhM396yLw/itau-sm2-1.jpg"
- },
  "https://exame.com/invest/mercados/veja-quais-empresas-da-bolsa-vao-pagar-dividendos-em-dezembro/": {
   "titulo": "Veja quais empresas da bolsa vão pagar dividendos em dezembro",
   "fonte": "Exame",
@@ -261,6 +243,24 @@
   "titulo": "BB melhorará resultados até 1º tri de 2027, e troca de comando é especulação, diz presidente",
   "fonte": "Folha Mercado",
   "dt": "2026-12-05T16:45:00+00:00",
+  "img": ""
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/07/presidente-de-banco-e-fundadora-da-kalshi-as-duas-brasileiras-entre-as-mulheres-mais-poderosas-do-mundo-em-2026.ghtml": {
+  "titulo": "Lista de mulheres mais poderosas do mundo em 2026 tem duas brasileiras; conheça",
+  "fonte": "G1 Economia",
+  "dt": "2026-12-07T19:14:57+00:00",
+  "img": "https://s2-g1.glbimg.com/m4IpxvNIsjit8hR9YUEw4FFWoC8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/W/VwIuSBRlmdJcKUfF4YOQ/meow-meow-meow-meow-98-.png"
+ },
+ "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/com-apoio-de-vale-e-bndes-primeiro-fundo-brasileiro-para-minerais-criticos-capta-r-400-milhoes.shtml": {
+  "titulo": "Com apoio de Vale e BNDES, primeiro fundo brasileiro para minerais críticos capta R$ 400 milhões",
+  "fonte": "Folha Mercado",
+  "dt": "2026-12-07T18:44:00+00:00",
+  "img": ""
+ },
+ "https://investnews.com.br/negocios/casas-bahia-pede-autorizacao-para-financiamento-de-ate-r-1-bilhao-com-banco-do-brasil/": {
+  "titulo": "Casas Bahia pede autorização para financiamento de até R$ 1 bilhão com Banco do Brasil",
+  "fonte": "InvestNews",
+  "dt": "2026-12-07T12:52:13+00:00",
   "img": ""
  }
 }

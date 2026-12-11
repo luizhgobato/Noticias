@@ -1,58 +1,4 @@
 {
- "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/surpresas-na-inflacao-afastam-expectativas-da-meta-e-prolongam-pressao-sobre-os-precos-diz-itau.shtml": {
-  "titulo": "Surpresas na inflação afastam expectativas da meta e prolongam pressão sobre os preços, diz Itaú",
-  "fonte": "Folha Mercado",
-  "dt": "2026-12-03T16:00:00+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/o-valor-que-a-elo-vai-desembolsar-por-naming-rights-de-arena-mane-garrincha/": {
-  "titulo": "O valor que a Elo vai desembolsar por ‘naming rights’ de Arena Mané Garrincha",
-  "fonte": "Money Times",
-  "dt": "2026-12-03T18:15:47+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/caffarelli-labuto-ou-abreu-o-que-o-btg-pensa-sobre-os-nomes-cotados-para-comandar-o-banco-do-brasil-bbas3-miql/": {
-  "titulo": "Caffarelli, Labuto ou Abreu? O que o BTG pensa sobre os nomes cotados para comandar o Banco do Brasil (BBAS3)",
-  "fonte": "Money Times",
-  "dt": "2026-12-03T17:17:53+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/adeus-taesa-taee11-e-caixa-seguridade-cxse3-safra-tira-dupla-da-carteira-de-dividendos-veja-quais-entraram-rnda/": {
-  "titulo": "Adeus, Taesa (TAEE11) e Caixa Seguridade (CXSE3): Safra tira dupla da carteira de dividendos; veja quais entraram",
-  "fonte": "Money Times",
-  "dt": "2026-12-03T17:14:21+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/moodys-corta-nota-do-banco-do-brasil-bbas3-mas-mantem-rating-por-expectativa-de-apoio-do-governo-mlim/": {
-  "titulo": "Moody’s corta nota do Banco do Brasil (BBAS3), mas mantém rating por expectativa de apoio do governo",
-  "fonte": "Money Times",
-  "dt": "2026-12-03T19:24:31+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/as-4-acoes-para-investir-na-bolsa-em-2027-segundo-gestores-do-itau-asset/": {
-  "titulo": "As 4 ações para investir na Bolsa em 2027, segundo gestores do Itaú Asset",
-  "fonte": "Money Times",
-  "dt": "2026-12-03T20:34:37+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/ia-inteligencia-artificial-vai-aumentar-participacao-dos-lucros-no-pib-diz-bruno-serra-do-itau-mlim/": {
-  "titulo": "‘IA vai aumentar participação dos lucros no PIB. Tem que estar posicionado em ações dos EUA’, diz Bruno Serra, do Itaú",
-  "fonte": "Money Times",
-  "dt": "2026-12-03T21:39:28+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/nubank-discriminado-entenda-a-resolucao-do-cade-que-pode-punir-banco-do-brasil-bradesco-caixa-e-santander/": {
-  "titulo": "Nubank discriminado? Entenda a resolução do Cade que pode punir Banco do Brasil, Bradesco, Caixa e Santander",
-  "fonte": "Money Times",
-  "dt": "2026-12-03T22:32:38+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/o-que-mudou-nos-mercados-apos-o-trabuco-gestores-do-itau-projetam-2027-mlim/": {
-  "titulo": "O que mudou nos mercados após o Trabuco? Gestores do Itaú projetam 2027",
-  "fonte": "Money Times",
-  "dt": "2026-12-03T22:15:31+00:00",
-  "img": ""
- },
  "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/04/bolsa-em-2027-onde-gestores-enxergam-oportunidades-no-brasil-e-no-exterior.ghtml": {
   "titulo": "Bolsa em 2027: onde gestores enxergam oportunidades no Brasil e no exterior",
   "fonte": "Valor Investe",
@@ -124,5 +70,47 @@
   "fonte": "Money Times",
   "dt": "2026-12-09T10:48:13+00:00",
   "img": ""
+ },
+ "https://www.bloomberglinea.com.br/2026/12/10/itau-recebe-aval-de-agencia-dos-eua-e-avanca-para-obter-licencas-bancarias-no-pais/": {
+  "titulo": "Itaú recebe aval de agência dos EUA e avança para obter licenças bancárias no país",
+  "fonte": "Bloomberg Línea",
+  "dt": "2026-12-10T23:20:37+00:00",
+  "img": "https://www.bloomberglinea.com/resizer/v2/PGYDFVDCQ5DI3JG3B2AU6I2LZQ.png?auth=88f524d08a1bbf72875f3cefe2e9089cb9d15896e76bcf7eb41ad714dbef743f&smart=true&width=1200&height=675"
+ },
+ "https://valorinveste.globo.com/produtos/investimento-no-exterior/noticia/2026/12/10/itau-oferecera-carteiras-administradas-de-aplicacoes-no-exterior-para-pequeno-investidor.ghtml": {
+  "titulo": "Itaú oferecerá carteiras administradas de aplicações no exterior para pequeno investidor",
+  "fonte": "Valor Investe",
+  "dt": "2026-12-10T22:40:34+00:00",
+  "img": "https://s2-valorinveste.glbimg.com/KJ9M83xNi3iz6Nop9zyibwmFrS4=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2025/A/m/dgSXV9SfOOZViPyboP0A/gettyimages-519516503.jpg"
+ },
+ "https://www.moneytimes.com.br/senado-restringe-ao-agro-o-uso-de-creditos-tributarios-e-banco-do-brasil-bbas3-deve-ser-principal-beneficiado-mazv/": {
+  "titulo": "Senado restringe ao agro o uso de créditos tributários, e Banco do Brasil (BBAS3) deve ser principal beneficiado",
+  "fonte": "Money Times",
+  "dt": "2026-12-10T21:49:15+00:00",
+  "img": ""
+ },
+ "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/10/fim-da-isencao-do-ir-em-titulos-implicara-maior-exigencia-de-retornos-diz-itau.ghtml": {
+  "titulo": "Fim da isenção do IR em títulos implicará maior exigência de retornos, diz Itaú",
+  "fonte": "Valor Investe",
+  "dt": "2026-12-10T21:44:48+00:00",
+  "img": "https://s2-valorinveste.glbimg.com/Yzjk0s0Vwo2GGiv9NWVtZWA5uUk=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2021/a/y/n7mLzCS8O4M1CV46MvZA/020621carlos024.jpg"
+ },
+ "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/itau-obtem-aprovacao-nos-eua-para-criar-banco-e-amplia-estrategia-de-investimentos-no-exterior.shtml": {
+  "titulo": "Itaú obtém aprovação nos EUA para criar banco e amplia estratégia de investimentos no exterior",
+  "fonte": "Folha Mercado",
+  "dt": "2026-12-10T21:26:00+00:00",
+  "img": ""
+ },
+ "https://www.moneytimes.com.br/itau-recebe-aprovacao-do-fdic-e-avanca-na-criacao-de-banco-nos-eua-mlim/": {
+  "titulo": "Itaú recebe aprovação de fundo garantidor e avança na criação de banco nos EUA",
+  "fonte": "Money Times",
+  "dt": "2026-12-10T21:20:37+00:00",
+  "img": ""
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml": {
+  "titulo": "Itaú recebe aval nos EUA para abrir banco e aguarda última autorização para operar no país",
+  "fonte": "G1 Economia",
+  "dt": "2026-12-10T20:47:28+00:00",
+  "img": "https://s2-g1.glbimg.com/p1wE1SVbt7CLvsD9tO4CKZW7dbM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/H/7RShsGTmadKQ5K9zMgBg/itau.jpg"
  }
 }

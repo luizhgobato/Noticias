@@ -1,22 +1,4 @@
 {
- "https://www.moneytimes.com.br/petrobras-petr4-mais-veja-12-acoes-e-fundos-recomendados-pelo-btg-para-buscar-renda-em-dezembro-igdl/": {
-  "titulo": "Petrobras (PETR4), Itaú (ITUB4) e mais: veja 12 ações e fundos recomendados pelo BTG para buscar renda em dezembro",
-  "fonte": "Money Times",
-  "dt": "2026-12-04T18:40:19+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/dividendos-as-melhores-acoes-para-ter-na-carteira-agora-segundo-btg/": {
-  "titulo": "Dividendos: as melhores ações para ter na carteira agora, segundo BTG",
-  "fonte": "Money Times",
-  "dt": "2026-12-04T19:59:42+00:00",
-  "img": ""
- },
- "https://www.cnnbrasil.com.br/branded-content/nacional/itau-empresas-ilumina-ponte-estaiada-em-homenagem-a-empreendedores/": {
-  "titulo": "Itaú Empresas ilumina Ponte Estaiada em homenagem a empreendedores",
-  "fonte": "CNN Brasil",
-  "dt": "2026-12-05T01:13:17+00:00",
-  "img": ""
- },
  "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bb-melhorara-resultados-ate-1o-tri-de-2027-e-troca-de-comando-e-especulacao-diz-presidente.shtml": {
   "titulo": "BB melhorará resultados até 1º tri de 2027, e troca de comando é especulação, diz presidente",
   "fonte": "Folha Mercado",
@@ -124,5 +106,11 @@
   "fonte": "Money Times",
   "dt": "2026-12-11T16:00:55+00:00",
   "img": ""
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/11/aplicativo-do-banco-do-brasil-apresenta-instabilidade-nesta-sexta-feira.ghtml": {
+  "titulo": "Aplicativo do Banco do Brasil apresenta instabilidade nesta sexta-feira",
+  "fonte": "G1 Economia",
+  "dt": "2026-12-11T21:17:28+00:00",
+  "img": "https://s2-g1.glbimg.com/OtzJd_W8aiGxMfru67Szx17k27w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/h/3jafnBSJy4wmF0Boe3Mg/enem-11-.png"
  }
 }

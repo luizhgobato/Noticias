@@ -11,12 +11,6 @@
   "dt": "2026-12-08T15:34:29+00:00",
   "img": "https://s2-valorinveste.glbimg.com/g-CajFQFUXOG160OsVL6-yzmN78=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2020/z/a/AbK6PATj2i0KOpf6HysA/gettyimages-847334914.jpg"
  },
- "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-deve-escolher-rossano-maranhao-para-presidir-banco-do-brasil-diante-de-crise.shtml": {
-  "titulo": "Lula deve escolher Rossano Maranhão para presidir Banco do Brasil diante de crise",
-  "fonte": "Folha Mercado",
-  "dt": "2026-12-08T13:44:00+00:00",
-  "img": ""
- },
  "https://www.moneytimes.com.br/casas-bahia-bhia3-esclarece-financiamento-de-ate-r-1-bilhao-com-banco-do-brasil-bdap/": {
   "titulo": "Casas Bahia (BHIA3) esclarece financiamento de até R$ 1 bilhão com Banco do Brasil",
   "fonte": "Money Times",
@@ -136,5 +130,35 @@
   "fonte": "InfoMoney",
   "dt": "2026-12-15T12:35:38+00:00",
   "img": "https://www.infomoney.com.br/wp-content/uploads/2022/06/Natura-Oscar-Freire2-1024x585-1.webp?fit=300%2C171&amp;quality=70&amp;strip=all"
+ },
+ "https://www.moneytimes.com.br/fim-da-escala-6x1-entra-na-conta-e-itau-bba-rebaixa-fleury-flry3-veja-o-que-esperar-da-acao-mazv/": {
+  "titulo": "Fim da escala 6×1 entra na conta e Itaú BBA rebaixa Fleury (FLRY3); veja o que esperar da ação",
+  "fonte": "Money Times",
+  "dt": "2026-12-15T14:10:44+00:00",
+  "img": ""
+ },
+ "https://www.infomoney.com.br/mercados/fleury-itau-bba-ve-pouco-espaco-para-alta-e-corta-flry3-para-neutra-acao-cai/": {
+  "titulo": "Fleury: Itaú BBA vê pouco espaço para alta e corta FLRY3 para neutra; ação cai",
+  "fonte": "InfoMoney",
+  "dt": "2026-12-15T13:56:43+00:00",
+  "img": "https://www.infomoney.com.br/wp-content/uploads/2021/07/analise-resultado-fleury.jpeg?fit=300%2C206&amp;quality=70&amp;strip=all"
+ },
+ "https://www.moneytimes.com.br/natura-natu3-itau-bba-rebaixa-acao-para-venda-e-passa-tesoura-no-preco-alvo-acoes-caem-7-lmrs/": {
+  "titulo": "Natura (NATU3): Itaú BBA rebaixa ação para venda e passa tesoura no preço-alvo; ações caem 7%",
+  "fonte": "Money Times",
+  "dt": "2026-12-15T13:54:00+00:00",
+  "img": ""
+ },
+ "https://www.moneytimes.com.br/bolsa-brasileira-perde-encanto-entre-gestores-e-ibovespa-deve-ficar-abaixo-de-200-mil-pontos-em-2027-lils/": {
+  "titulo": "As ações preferidas dos gestores para 2027, apesar da cautela com a Bolsa brasileira",
+  "fonte": "Money Times",
+  "dt": "2026-12-15T13:46:46+00:00",
+  "img": ""
+ },
+ "https://www.moneytimes.com.br/selic-refem-do-fiscal-economistas-veem-cortes-em-junho-e-alerta-para-fantasma-da-dominancia-fiscal-jcav/": {
+  "titulo": "Selic refém do fiscal? Economistas veem cortes em junho e alertam para fantasma da dominância fiscal",
+  "fonte": "Money Times",
+  "dt": "2026-12-15T13:44:40+00:00",
+  "img": ""
  }
 }

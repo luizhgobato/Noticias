@@ -1,58 +1,4 @@
 {
- "https://www.infomoney.com.br/mercados/itau-bba-rebaixa-natura-natu3-para-venda-e-corta-preco-alvo-de-r-10-para-r-380-desempenho-acoes/": {
-  "titulo": "Itaú BBA rebaixa Natura (NATU3) para venda e corta preço-alvo de R$ 10 para R$ 3,80",
-  "fonte": "InfoMoney",
-  "dt": "2026-12-15T12:35:38+00:00",
-  "img": "https://www.infomoney.com.br/wp-content/uploads/2022/06/Natura-Oscar-Freire2-1024x585-1.webp?fit=300%2C171&amp;quality=70&amp;strip=all"
- },
- "https://www.moneytimes.com.br/fim-da-escala-6x1-entra-na-conta-e-itau-bba-rebaixa-fleury-flry3-veja-o-que-esperar-da-acao-mazv/": {
-  "titulo": "Fim da escala 6×1 entra na conta e Itaú BBA rebaixa Fleury (FLRY3); veja o que esperar da ação",
-  "fonte": "Money Times",
-  "dt": "2026-12-15T14:10:44+00:00",
-  "img": ""
- },
- "https://www.infomoney.com.br/mercados/fleury-itau-bba-ve-pouco-espaco-para-alta-e-corta-flry3-para-neutra-acao-cai/": {
-  "titulo": "Fleury: Itaú BBA vê pouco espaço para alta e corta FLRY3 para neutra; ação cai",
-  "fonte": "InfoMoney",
-  "dt": "2026-12-15T13:56:43+00:00",
-  "img": "https://www.infomoney.com.br/wp-content/uploads/2021/07/analise-resultado-fleury.jpeg?fit=300%2C206&amp;quality=70&amp;strip=all"
- },
- "https://www.moneytimes.com.br/natura-natu3-itau-bba-rebaixa-acao-para-venda-e-passa-tesoura-no-preco-alvo-acoes-caem-7-lmrs/": {
-  "titulo": "Natura (NATU3): Itaú BBA rebaixa ação para venda e passa tesoura no preço-alvo; ações caem 7%",
-  "fonte": "Money Times",
-  "dt": "2026-12-15T13:54:00+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/bolsa-brasileira-perde-encanto-entre-gestores-e-ibovespa-deve-ficar-abaixo-de-200-mil-pontos-em-2027-lils/": {
-  "titulo": "As ações preferidas dos gestores para 2027, apesar da cautela com a Bolsa brasileira",
-  "fonte": "Money Times",
-  "dt": "2026-12-15T13:46:46+00:00",
-  "img": ""
- },
- "https://www.moneytimes.com.br/selic-refem-do-fiscal-economistas-veem-cortes-em-junho-e-alerta-para-fantasma-da-dominancia-fiscal-jcav/": {
-  "titulo": "Selic refém do fiscal? Economistas veem cortes em junho e alertam para fantasma da dominância fiscal",
-  "fonte": "Money Times",
-  "dt": "2026-12-15T13:44:40+00:00",
-  "img": ""
- },
- "https://valorinveste.globo.com/mercados/noticia/2026/12/15/otimismo-com-o-mercado-brasileiro-cai-a-metade-e-bate-minima-em-pesquisa-do-itau-bba.ghtml": {
-  "titulo": "Otimismo com o mercado brasileiro cai à metade e bate mínima em pesquisa do Itaú BBA",
-  "fonte": "Valor Investe",
-  "dt": "2026-12-15T14:47:41+00:00",
-  "img": "https://s2-valorinveste.glbimg.com/wuNtQmrdHaXASdvINEJeTLXNLUs=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2020/p/l/iGLFA3Rm68QQflxjBvbw/gettyimages-1063239302.jpg"
- },
- "https://www.moneytimes.com.br/projeto-de-lei-pode-dar-novo-folego-ao-capital-do-banco-do-brasil-e-do-bradesco-veja-quem-mais-pode-ganhar-miql/": {
-  "titulo": "Projeto de lei pode dar novo fôlego ao capital do Banco do Brasil e do Bradesco; veja quem mais pode ganhar",
-  "fonte": "Money Times",
-  "dt": "2026-12-15T14:34:15+00:00",
-  "img": ""
- },
- "https://exame.com/invest/mercados/reforma-tributaria-pode-tirar-r-300-milhoes-do-resultado-da-natura-em-2027-diz-bba/": {
-  "titulo": "Reforma tributária pode tirar R$ 300 milhões do resultado da Natura em 2027, diz BBA",
-  "fonte": "Exame",
-  "dt": "2026-12-15T11:33:34+00:00",
-  "img": ""
- },
  "https://www.moneytimes.com.br/gringos-reduzem-apetite-por-bancos-brasileiros-mas-itau-e-btg-seguem-no-radar-confira-as-preferidas-miql/": {
   "titulo": "Gringos reduzem apetite por bancos brasileiros, mas Itaú e BTG seguem no radar; confira as preferidas",
   "fonte": "Money Times",
@@ -196,5 +142,17 @@
   "fonte": "InvestNews",
   "dt": "2026-12-21T20:17:22+00:00",
   "img": ""
+ },
+ "https://www.moneytimes.com.br/ibovespa-entra-em-zona-de-venda-excessiva-nas-contas-do-itau-bba-lils/": {
+  "titulo": "Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA",
+  "fonte": "Money Times",
+  "dt": "2026-12-22T15:59:03+00:00",
+  "img": ""
+ },
+ "https://www.cnnbrasil.com.br/agro/safra-de-milho-do-2/": {
+  "titulo": "Safra de milho do Brasil pode atingir 147 mi t em 2026/27, estima Itaú BBA",
+  "fonte": "CNN Brasil",
+  "dt": "2026-12-22T14:06:51+00:00",
+  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportAgribusinessNews/tagreuters.com2026binary_LYNXNPEMA91RD-BASEIMAGE.jpg?w=200"
  }
 }

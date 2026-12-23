@@ -1,10 +1,4 @@
 {
- "https://www.moneytimes.com.br/dividendos-de-ate-157-estes-sao-os-7-fiis-escolhidos-pelo-bb-para-2027-igdl/": {
-  "titulo": "Dividendos de até 15,7%: estes são os 7 FIIs escolhidos pelo BB para 2027",
-  "fonte": "Money Times",
-  "dt": "2026-12-16T18:29:27+00:00",
-  "img": ""
- },
  "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/16/vale-vale3-recupera-espaco-e-volta-a-superar-itau-itub4-na-segunda-previa-do-ibovespa.ghtml": {
   "titulo": "Vale (VALE3) recupera espaço e volta a superar Itaú (ITUB4) na segunda prévia do Ibovespa",
   "fonte": "Valor Investe",
@@ -106,5 +100,17 @@
   "fonte": "Brazil Journal",
   "dt": "2026-12-22T19:54:00+00:00",
   "img": "https://codex-braziljournal.codexcdn.net/assets/asorigZuMSalEiDH1.jpg"
+ },
+ "https://www.infomoney.com.br/onde-investir/premio-outliers-infomoney-2027-gestoras-indicadas-votacao/": {
+  "titulo": "Itaú, BTG, Kinea e XP lideram indicações ao Prêmio Outliers; vote agora",
+  "fonte": "InfoMoney",
+  "dt": "2026-12-23T18:29:38+00:00",
+  "img": "https://www.infomoney.com.br/wp-content/uploads/2026/07/expert-xp-20260724-rodrigo-flores-5.jpg?fit=300%2C200&amp;quality=50&amp;strip=all"
+ },
+ "https://valorinveste.globo.com/mercados/brasil-e-politica/programas-sociais/noticia/2026/12/23/prazo-para-sacar-abono-salarial-do-pispasep-termina-dia-30-veja-se-tem-dinheiro-a-receber.ghtml": {
+  "titulo": "Prazo para sacar abono salarial do PIS/Pasep termina dia 30; veja se tem dinheiro a receber",
+  "fonte": "Valor Investe",
+  "dt": "2026-12-23T18:00:01+00:00",
+  "img": "https://s2-valorinveste.glbimg.com/GbEa8vf4Ke1inb5hnlmzwE1NYnU=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2019/e/U/OfXF0qTfOwCWEPJUu6sg/carteira-de-trabalho.jpg"
  }
 }

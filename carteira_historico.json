@@ -1,10 +1,4 @@
 {
- "https://www.bloomberglinea.com.br/negocios/brasil-tem-100-mil-familias-com-perfil-para-cartao-de-elite-diz-vp-da-mastercard/": {
-  "titulo": "Brasil tem 100 mil famílias com perfil para cartão de elite, diz VP da Mastercard",
-  "fonte": "Bloomberg Línea",
-  "dt": "2026-12-17T09:45:25+00:00",
-  "img": "https://www.bloomberglinea.com/resizer/v2/7I3WU4EZVVBCHD3WSFIQI5QX5A.png?auth=b5a589b30396b907ca28041d1f2054e160250514c7a35e98ac618d0a9267e550&smart=true&width=1200&height=675"
- },
  "https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-paradoxo-tributario-que-pode-dar-um-folego-bilionario-ao-banco/": {
   "titulo": "Banco do Brasil (BBAS3): o paradoxo tributário que pode dar um fôlego bilionário ao banco",
   "fonte": "Money Times",
@@ -100,5 +94,11 @@
   "fonte": "Valor Investe",
   "dt": "2026-12-23T18:00:01+00:00",
   "img": "https://s2-valorinveste.glbimg.com/GbEa8vf4Ke1inb5hnlmzwE1NYnU=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2019/e/U/OfXF0qTfOwCWEPJUu6sg/carteira-de-trabalho.jpg"
+ },
+ "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria.shtml": {
+  "titulo": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária",
+  "fonte": "Folha Mercado",
+  "dt": "2026-12-24T16:06:00+00:00",
+  "img": ""
  }
 }

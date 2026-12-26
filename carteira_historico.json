@@ -1,10 +1,4 @@
 {
- "https://www.moneytimes.com.br/itau-itub4-axia-energia-axia3-e-mais-3-acoes-para-bater-o-ibovespa-no-curto-prazo-segundo-a-terra-investimentos-lmrs/": {
-  "titulo": "Itaú (ITUB4), Axia Energia (AXIA3) e mais 3 ações para bater o Ibovespa no curto prazo, segundo a Terra Investimentos",
-  "fonte": "Money Times",
-  "dt": "2026-12-19T14:50:00+00:00",
-  "img": ""
- },
  "https://www.moneytimes.com.br/dividendos-da-bb-seguridade-bbse3-e-sanepar-sapr11-e-fii-depachando-agencia-do-bb-bbsa3-o-que-bombou-na-semana/": {
   "titulo": "Dividendos da BB Seguridade (BBSE3) e Sanepar (SAPR11) e FII despachando agência do BB (BBSA3); o que bombou na semana?",
   "fonte": "Money Times",
@@ -88,5 +82,11 @@
   "fonte": "Money Times",
   "dt": "2026-12-24T14:54:46+00:00",
   "img": ""
+ },
+ "https://www.cnnbrasil.com.br/economia/money/negocios/banco-do-brasil-passa-a-vender-esim-dos-correios-por-aplicativo/": {
+  "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+  "fonte": "CNN Brasil",
+  "dt": "2026-12-26T16:31:41+00:00",
+  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/25_03_2026_aldeia_indigena_santo_andre_fotos_rafael_carvalho_195.jpg.jpeg?w=200"
  }
 }

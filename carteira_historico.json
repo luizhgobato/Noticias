@@ -102,10 +102,10 @@
   "img": ""
  },
  "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml": {
-  "titulo": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+  "titulo": "Ações do Banco do Brasil sobem 2,54% com confirmação de mudança no comando",
   "fonte": "G1 Economia",
   "dt": "2026-12-29T16:27:34+00:00",
-  "img": "https://s2-g1.glbimg.com/xwWTGMQJQ5aPDJU9KePJv8MnSTk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/W/H/OqlHLhRV2zoCPFr7WSgA/2023-01-16t230936z-1534716540-rc2xry9cnilg-rtrmadp-3-brazil-politics.jpg"
+  "img": "https://s2-g1.glbimg.com/OtzJd_W8aiGxMfru67Szx17k27w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/h/3jafnBSJy4wmF0Boe3Mg/enem-11-.png"
  },
  "https://www.moneytimes.com.br/banco-do-brasil-bbas3-lidera-altas-entre-os-bancos-apos-noticia-de-troca-de-comando-mazv/": {
   "titulo": "Banco do Brasil (BBAS3) lidera altas entre os bancos após notícia de troca de comando",
@@ -126,9 +126,9 @@
   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/edinho-silva-pt.jpg?w=200"
  },
  "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/": {
-  "titulo": "Banco do Brasil (BBAS3): ações sobem mais de 3% com anúncio de novo CEO",
+  "titulo": "Banco do Brasil (BBAS3): ações fecham com alta de 2,5% após anúncio de novo CEO",
   "fonte": "InfoMoney",
-  "dt": "2026-12-29T19:39:37+00:00",
+  "dt": "2026-12-29T22:01:18+00:00",
   "img": "https://www.infomoney.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-16.53.59.jpeg?fit=300%2C185&amp;quality=70&amp;strip=all"
  },
  "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo/": {
@@ -153,12 +153,18 @@
   "titulo": "Banco do Brasil fecha em alta de mais de 2% após indicação de Rossano Maranhão à presidência",
   "fonte": "CNN Brasil",
   "dt": "2026-12-29T21:32:40+00:00",
-  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM3M0Y0-BASEIMAGE.jpg?w=200"
+  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ouro-banco-do-brasil-1.webp?w=200"
  },
  "https://investnews.com.br/economia/quem-e-rossano-maranhao-banco-do-brasil/": {
   "titulo": "Quem é Rossano Maranhão, escolhido por Lula para comandar o Banco do Brasil",
   "fonte": "InvestNews",
   "dt": "2026-12-29T21:22:21+00:00",
+  "img": ""
+ },
+ "https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-074-com-mudanca-de-comando-do-banco-do-brasil-bbas3-e-indicadores-economicos-davs/": {
+  "titulo": "Ibovespa fecha em alta de 0,74% com mudança de comando do Banco do Brasil (BBAS3) e indicadores econômicos",
+  "fonte": "Money Times",
+  "dt": "2026-12-29T21:47:06+00:00",
   "img": ""
  }
 }

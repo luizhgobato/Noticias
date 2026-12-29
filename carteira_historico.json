@@ -1,16 +1,4 @@
 {
- "https://www.moneytimes.com.br/ibovespa-entra-em-zona-de-venda-excessiva-nas-contas-do-itau-bba-lils/": {
-  "titulo": "Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA",
-  "fonte": "Money Times",
-  "dt": "2026-12-22T15:59:03+00:00",
-  "img": ""
- },
- "https://www.cnnbrasil.com.br/agro/safra-de-milho-do-2/": {
-  "titulo": "Safra de milho do Brasil pode atingir 147 mi t em 2026/27, estima Itaú BBA",
-  "fonte": "CNN Brasil",
-  "dt": "2026-12-22T14:06:51+00:00",
-  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportAgribusinessNews/tagreuters.com2026binary_LYNXNPEMA91RD-BASEIMAGE.jpg?w=200"
- },
  "https://valorinveste.globo.com/mercados/renda-variavel/noticia/2026/12/22/e-se-a-selic-cair-antes-do-previsto-em-2027-veja-as-3-acoes-que-o-itau-bba-recomenda.ghtml": {
   "titulo": "E se a Selic cair antes do previsto em 2027? Veja as 3 ações que o Itaú BBA recomenda",
   "fonte": "Valor Investe",
@@ -106,5 +94,41 @@
   "fonte": "Agência Brasil",
   "dt": "2026-12-27T14:00:00+00:00",
   "img": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg"
+ },
+ "https://www.cnnbrasil.com.br/agro/calor-e-seca-ameacam-produtividade-da-soja-e-podem-reduzir-estimativas-da-safra-2026-27-aponta-itau-bba/": {
+  "titulo": "Calor e seca ameaçam produtividade da soja e podem reduzir estimativas da safra 2026/27, aponta Itaú BBA",
+  "fonte": "CNN Brasil",
+  "dt": "2026-12-29T17:42:00+00:00",
+  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportAgribusinessNews/tagreuters.com2026binary_LYNXMPEMBL13P-BASEIMAGE.jpg?w=200"
+ },
+ "https://www.cnnbrasil.com.br/economia/money/mercado/lula-define-mudanca-na-presidencia-do-banco-do-brasil/": {
+  "titulo": "Lula define mudança na presidência do Banco do Brasil, e Rossano Maranhão deve assumir comando",
+  "fonte": "CNN Brasil",
+  "dt": "2026-12-29T17:24:35+00:00",
+  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBK1BH-BASEIMAGE.jpg?w=200"
+ },
+ "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/rossano-maranhao-volta-a-presidencia-do-bb-para-enfrentar-inadimplencia-no-agro-de-novo-saiba-quem-e.shtml": {
+  "titulo": "Rossano Maranhão volta à presidência do BB para enfrentar inadimplência no agro de novo; saiba quem é",
+  "fonte": "Folha Mercado",
+  "dt": "2026-12-29T16:57:00+00:00",
+  "img": ""
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml": {
+  "titulo": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+  "fonte": "G1 Economia",
+  "dt": "2026-12-29T16:27:34+00:00",
+  "img": "https://s2-g1.glbimg.com/xwWTGMQJQ5aPDJU9KePJv8MnSTk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/W/H/OqlHLhRV2zoCPFr7WSgA/2023-01-16t230936z-1534716540-rc2xry9cnilg-rtrmadp-3-brazil-politics.jpg"
+ },
+ "https://www.moneytimes.com.br/banco-do-brasil-bbas3-lidera-altas-entre-os-bancos-apos-noticia-de-troca-de-comando-mazv/": {
+  "titulo": "Banco do Brasil (BBAS3) lidera altas entre os bancos após notícia de troca de comando",
+  "fonte": "Money Times",
+  "dt": "2026-12-29T15:26:31+00:00",
+  "img": ""
+ },
+ "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml": {
+  "titulo": "Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos",
+  "fonte": "Folha Mercado",
+  "dt": "2026-12-29T14:34:00+00:00",
+  "img": ""
  }
 }

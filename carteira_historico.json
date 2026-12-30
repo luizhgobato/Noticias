@@ -1,10 +1,4 @@
 {
- "https://www.infomoney.com.br/onde-investir/premio-outliers-infomoney-2027-gestoras-indicadas-votacao/": {
-  "titulo": "Itaú, BTG, Kinea e XP lideram indicações ao Prêmio Outliers; vote agora",
-  "fonte": "InfoMoney",
-  "dt": "2026-12-23T18:29:38+00:00",
-  "img": "https://www.infomoney.com.br/wp-content/uploads/2026/07/expert-xp-20260724-rodrigo-flores-5.jpg?fit=300%2C200&amp;quality=50&amp;strip=all"
- },
  "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria.shtml": {
   "titulo": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária",
   "fonte": "Folha Mercado",
@@ -172,5 +166,17 @@
   "fonte": "Folha Mercado",
   "dt": "2026-12-30T07:00:00+00:00",
   "img": ""
+ },
+ "https://www.moneytimes.com.br/cielo-adia-para-o-fim-de-2027-pagamento-de-r-34-bilhoes-em-dividendos-jcav/": {
+  "titulo": "Cielo adia para o fim de 2027 pagamento de R$ 3,4 bilhões em dividendos",
+  "fonte": "Money Times",
+  "dt": "2026-12-30T18:16:51+00:00",
+  "img": ""
+ },
+ "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml": {
+  "titulo": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
+  "fonte": "G1 Economia",
+  "dt": "2026-12-29T19:12:20+00:00",
+  "img": "https://s2-g1.glbimg.com/OtzJd_W8aiGxMfru67Szx17k27w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/h/3jafnBSJy4wmF0Boe3Mg/enem-11-.png"
  }
 }

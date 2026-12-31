@@ -1,10 +1,4 @@
 {
- "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria.shtml": {
-  "titulo": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária",
-  "fonte": "Folha Mercado",
-  "dt": "2026-12-24T16:06:00+00:00",
-  "img": ""
- },
  "https://www.cnnbrasil.com.br/infra/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria-de-distribuicao/": {
   "titulo": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária de distribuição",
   "fonte": "CNN Brasil",
@@ -22,12 +16,6 @@
   "fonte": "InfoMoney",
   "dt": "2026-12-25T17:00:00+00:00",
   "img": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Captura-de-tela-2026-11-11-234623.png?fit=300%2C180&amp;quality=70&amp;strip=all"
- },
- "https://www.moneytimes.com.br/conselho-da-equatorial-aprova-investimento-de-r32-bi-do-itau-em-subsidiaria-de-distribuicao/": {
-  "titulo": "Conselho da Equatorial (EQTL3) aprova investimento de R$ 3,2 bi do Itaú em subsidiária de distribuição",
-  "fonte": "Money Times",
-  "dt": "2026-12-24T14:54:46+00:00",
-  "img": ""
  },
  "https://www.cnnbrasil.com.br/economia/money/negocios/banco-do-brasil-passa-a-vender-esim-dos-correios-por-aplicativo/": {
   "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",

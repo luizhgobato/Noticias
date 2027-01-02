@@ -1,10 +1,4 @@
 {
- "https://www.cnnbrasil.com.br/economia/money/negocios/banco-do-brasil-passa-a-vender-esim-dos-correios-por-aplicativo/": {
-  "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
-  "fonte": "CNN Brasil",
-  "dt": "2026-12-26T16:31:41+00:00",
-  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTechnologyNews/tagreuters.com2025binary_LYNXMPEL6K0QF-BASEIMAGE.jpg?w=200"
- },
  "https://www.moneytimes.com.br/banco-do-brasil-bbas3-luiz-barsi-ve-recuperacao-em-algum-momento-e-diz-nao-vai-quebrar/": {
   "titulo": "Banco do Brasil (BBAS3): Luiz Barsi vê recuperação em algum momento e diz: ‘não vai quebrar’",
   "fonte": "Money Times",
@@ -160,5 +154,11 @@
   "fonte": "CNN Brasil",
   "dt": "2027-01-01T06:30:56+00:00",
   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/08/montagens-19.jpg?w=200"
+ },
+ "https://investnews.com.br/negocios/geriba-avanca-acoes-raizen-crise/": {
+  "titulo": "Gestora Geribá sai na frente na disputa pelas ações da Raízen e fisga o Banco do Brasil",
+  "fonte": "InvestNews",
+  "dt": "2027-01-02T14:24:00+00:00",
+  "img": "https://www.youtube.com/embed/3b0xaeHVnyM"
  }
 }
